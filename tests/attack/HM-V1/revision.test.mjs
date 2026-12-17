@@ -58,7 +58,8 @@ test('Only the accepted test earns the illustrated UBAI reward', () => {
 test('The post-launch share is one conditional sentence, distinct from the test reward', () => {
   assert.match(story.split('## Audience and aim')[0], /After Launch, one sentence about revenue/);
   assert.deepEqual(scenes.filter(text => /\brevenue\b/i.test(text)).map(text => text.slice(0, 2)), ['09']);
-  assert.deepEqual(quotes(scene(9)), ['If the app earns net revenue, every eligible contributor gets a share in HANS.']);
+  const line = 'If the app earns net revenue, every eligible contributor gets a share in HANS.';
+  assert.deepEqual(quotes(scene(9)), [line]);
   assert.doesNotMatch(scene(8) + scene(9), /guarantee|payout/i);
 });
 
