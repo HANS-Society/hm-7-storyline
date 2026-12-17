@@ -4,7 +4,7 @@
 
 Liv puts a bag of ice back in the freezer. It’s her first time using Mateo’s picnic app. Her phone tells her Ben’s bringing ice and the picnic still needs cups. The little cup on the screen takes us back to Mateo’s napkin sketch. We follow him through HANS Society as another member spots a flaw in his idea, one agent builds the app, a second tests it and the community gives it a name. Back at the picnic, Mateo finally gets to pour the lemonade.
 
-For the author’s review, please approve the fictional picnic and the race between two taps as our way to show what a second member contributes. I’ve assumed we can invent the winning name “I’ll Bring” for this example. The brief narrows the idea’s promise of rewards for everyone. We show one approved UBAI reward for accepted work and make the separate HANS share conditional on net revenue and eligibility. Please confirm that distinction before storyboarding.
+For the author’s review, please approve the two taps as the moment Rosa changes the app. I’ve assumed the fictional name “I’ll Bring” works for the picnic. The tester’s UBAI reward stays with the accepted test. After Launch, one sentence about revenue brings us back to the people who made the app. Your new closing line replaces the original in both the voice and the final frame.
 
 ## Audience and aim
 
@@ -104,27 +104,27 @@ The cup becomes the icon above “Launch” and “Naming contest”. Members sl
 
 ### Scene 09
 
-**88–99 seconds · If the app earns money**
+**88–97 seconds · The people behind the cup**
 
-Set the first caption in two parts. Hold “If the app earns net revenue,” above the icon. On “eligible”, trace a dotted line to the contributors’ task sheets and reveal “eligible contributors share a portion in HANS.” Keep the condition in view until the whole sentence clears. Let the last caption stand alone. Keep the music quiet. No coins, amounts or payment sounds. Match the cup icon to the one on Liv’s phone.
+Pull back from the striped cup to the two desks from Scene 06. The builder and tester each have the finished app open. They catch each other’s eye across the split screen and smile. Let the plucked tune soften. Move in on the cup until it matches the one on Liv’s phone.
 
-**Voice** “If the app earns net revenue, eligible contributors share a portion in HANS. Voting, viewing or sharing alone doesn’t guarantee a payout.”
+**Voice** “If the app earns net revenue, every eligible contributor gets a share in HANS.”
 
-**Portrait** Run the line down from the condition to the work. **Landscape** Run it across, with the condition visible at the left. Use each matching caption as the graphic itself.
+**Portrait** Stack the two screens, then tilt up to the faces behind them. Hold the words up to the comma above the picture while the rest appears in the lower band. **Landscape** Frame the desks side by side with the cup between them. Keep the whole caption below, breaking at the comma.
 
 ### Scene 10
 
-**99–116 seconds · The first pour**
+**97–116 seconds · The first pour**
 
 Finish the reach from Scene 01. Liv takes the cups. Cut on the stack landing beside Mateo’s jug. This time a cup slides under the spout. Drop the music for the fizz of lemonade. Liv taps “Share” on “I’ll Bring” and chooses “Next week’s host”. The striped cup lands on another phone.
 
-At 110 seconds, cut to navy and begin the closing line. Hold the official white H with “HANS Society”, “Build your dreams with HANS.”, “www.joinhans.io” and “A HANS Society film” completely still through 116 seconds. The invitation doubles as the last caption. Resolve the tune and leave the last two seconds clear of speech.
+At 108 seconds, cut to navy. Hold the official white H, “Build it. Launch it. All with HANS Society.”, “www.joinhans.io” and “A HANS Society film” completely still through 116 seconds. The invitation doubles as the last caption. Give the first two sentences a beat each, then let the last one land with the music. Leave the final two seconds clear of speech.
 
 **Voice** “This time, Mateo gets to pour. Liv sends the app to next week’s host.”
 
-**Closing voice** “Build your dreams with HANS.”
+**Closing voice** “Build it. Launch it. All with HANS Society.”
 
-**Portrait** Follow the cup down to the table. Stack the lockup, invitation, address and credit in that order. **Landscape** Match the jug on the left to the arriving cup on the right. End with the lockup at left and the three lines at right. Keep the address on one line in both.
+**Portrait** Follow the cup down to the table. Centre the H above the invitation and break the line after “Launch it.” Place the address and credit below. **Landscape** Match the jug on the left to the arriving cup on the right. End with the H at left and the invitation, address and credit at right. Keep the address on one line in both.
 
 ## Look and sound
 
@@ -132,4 +132,4 @@ Use cut paper, a navy pencil line and warm daylight. Let the rough edge of the n
 
 Compose 9:16 and 16:9 independently. Reserve the lower fifth for level, high-contrast captions. Break at a breath, with at most two lines per caption block. On mute, the eye should go from the rejected ice to the striped cup, from two ticks to one name, and from that same name to a full cup. Keep the approval, conditional revenue wording and final address legible without the soundtrack.
 
-Use one warm, lightly amused narrator. Let the two taps interrupt the plucked rhythm in Scene 04 and recur at the same spacing in Scene 06. The first time we hear them, leave a puzzled silence. The second time, let the music answer. Give the pour its own beat. Before locking picture, listen to one unhurried full read against both compositions. Trim copy if a scene runs long. Let a short line finish naturally and use the pause for the action. Preserve the six-second end frame.
+Use one warm, lightly amused narrator. Let the two taps interrupt the plucked rhythm in Scene 04 and recur at the same spacing in Scene 06. The first time we hear them, leave a puzzled silence. The second time, let the music answer. Give the pour its own beat. Before locking picture, listen to one unhurried full read against both compositions. Trim copy if a scene runs long. Let a short line finish naturally and use the pause for the action. Preserve the eight-second end frame.
