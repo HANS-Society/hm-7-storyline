@@ -61,6 +61,17 @@
       "tests": [
         "tests/public/storyline.test.mjs"
       ]
+    },
+    "HM-N1": {
+      "kind": "fix",
+      "paths": [
+        "storyline/**"
+      ],
+      "packages": [],
+      "attackTests": {}
+    },
+    "HM-V1": {
+      "kind": "verify"
     }
   }
 }
